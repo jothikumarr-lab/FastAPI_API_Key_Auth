@@ -1,0 +1,1 @@
+fastapi\nuvicorn\npytest\nhttpx\npython-dotenv\npytest-cov\n
